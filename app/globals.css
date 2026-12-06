@@ -1298,6 +1298,64 @@ body.menu-open .fixed-brand {
 
 /* ---- homepage Reviews section ---- */
 /* tighten the vertical gap between the Reviews and Events teaser (adjacent) */
+/* ---------- video feature (full-bleed still linking to YouTube) ---------- */
+.video-feature {
+  overflow: hidden;
+}
+.vf-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+.vf-link:focus-visible {
+  outline: 3px solid #4a2a8c;
+  outline-offset: -3px;
+}
+.vf-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.25s ease;
+}
+.vf-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 117px;
+  height: 86px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+.vf-play svg {
+  width: 47px;
+  height: auto;
+}
+.vf-link:hover .vf-img {
+  transform: scale(1.02);
+}
+.vf-link:hover .vf-play {
+  transform: translate(-50%, -50%) scale(1.06);
+  background: rgba(255, 255, 255, 0.28);
+}
+@media (max-width: 560px) {
+  .vf-play {
+    width: 86px;
+    height: 65px;
+    border-radius: 16px;
+  }
+  .vf-play svg {
+    width: 36px;
+  }
+}
+
 .reviews {
   padding-bottom: 48px;
 }
