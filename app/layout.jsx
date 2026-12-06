@@ -1,4 +1,4 @@
-import { Inter, JetBrains_Mono } from "next/font/google";
+import { Inter, Cutive_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import FixedBrand from "@/components/FixedBrand2";
@@ -12,9 +12,11 @@ const inter = Inter({
   display: "swap",
 });
 
-const jbmono = JetBrains_Mono({
+// Cutive Mono ships in a single regular weight.
+const cutiveMono = Cutive_Mono({
+  weight: "400",
   subsets: ["latin"],
-  variable: "--font-jbmono",
+  variable: "--font-cutive-mono",
   display: "swap",
 });
 
@@ -40,7 +42,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${inter.variable} ${jbmono.variable}`}>
+    <html lang="en" className={`${inter.variable} ${cutiveMono.variable}`}>
       <body>
         <div className="imprint" aria-hidden="true" />
         {children}

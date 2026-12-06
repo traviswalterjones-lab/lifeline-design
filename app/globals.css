@@ -36,7 +36,7 @@
   /* ---- type ---- */
   --font-sans: var(--font-inter), "Inter", "SF Pro Display", system-ui,
     -apple-system, helvetica, sans-serif;
-  --font-mono: var(--font-jbmono), "JetBrains Mono", "SF Mono", menlo, monospace;
+  --font-mono: var(--font-cutive-mono), "Cutive Mono", "Courier New", monospace;
 
   --w-air: 320;
   --w-light: 330;
@@ -518,13 +518,11 @@ body.menu-open .fixed-brand {
   text-transform: uppercase;
   color: #fff;
   opacity: 0.82;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
   padding-bottom: 3px;
-  transition: opacity 0.15s, border-color 0.15s;
+  transition: opacity 0.15s;
 }
 .ph-retailers a:hover {
   opacity: 1;
-  border-color: #fff;
 }
 @media (max-width: 560px) {
   .ph-cover {
@@ -802,13 +800,11 @@ body.menu-open .fixed-brand {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   opacity: 0.7;
-  border-bottom: 1px solid var(--hairline);
   padding-bottom: 3px;
-  transition: opacity 0.15s, border-color 0.15s;
+  transition: opacity 0.15s;
 }
 .retail-row a:hover {
   opacity: 1;
-  border-color: #000;
 }
 .finalcta .ed-date {
   color: rgba(0, 0, 0, 0.55);
