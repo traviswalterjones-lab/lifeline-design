@@ -37,6 +37,22 @@ export default function Footer() {
               <li><a href="/contact">Rights</a></li>
             </ul>
           </div>
+
+          <div className="foot-col">
+            <h4>Follow</h4>
+            <ul>
+              <li>
+                <a href="https://www.linkedin.com/in/donnellyglobe/" target="_blank" rel="noopener">
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/john.donnelly.3762" target="_blank" rel="noopener">
+                  Facebook
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
 
         <div className="foot-bottom">

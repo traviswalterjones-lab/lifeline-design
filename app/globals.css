@@ -822,7 +822,7 @@ body.menu-open .fixed-brand {
 }
 .foot-top {
   display: grid;
-  grid-template-columns: 1.7fr 1fr 1fr;
+  grid-template-columns: 1.7fr 1fr 1fr 1fr;
   gap: 40px;
   padding: 84px 0 56px;
 }
