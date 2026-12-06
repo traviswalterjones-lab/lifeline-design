@@ -22,7 +22,6 @@ export default function Reviews() {
           <p className="review-quote r">{`“${FEATURED.quote}”`}</p>
           <div className="review-cite r">
             <span className="rc-name">{FEATURED.name}</span>
-            <span className="rc-pub">{FEATURED.pub}</span>
           </div>
           <a
             className="review-link r"
