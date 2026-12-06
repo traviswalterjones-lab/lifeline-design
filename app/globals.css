@@ -1364,11 +1364,19 @@ body.menu-open .fixed-brand {
   flex: none;
 }
 
-.reviews {
-  padding-bottom: 48px;
-}
 .events-teaser {
   padding-top: 72px;
+}
+/* On tour → Reviews → In the news sit close together: 60px + 60px = 120px
+   between each (instead of the default 110px + 110px) */
+.events-teaser {
+  padding-bottom: 60px;
+}
+.reviews {
+  padding-block: 60px;
+}
+.media {
+  padding-top: 60px;
 }
 .reviews .eyebrow {
   margin-bottom: 18px;
@@ -1422,9 +1430,12 @@ body.menu-open .fixed-brand {
 .media {
   --media-gutter: max(40px, calc((100% - var(--maxw)) / 2 + 40px));
 }
-/* heading uses the shared .sec-head style (same as "On tour this fall") */
+/* heading uses the shared .sec-head style (same as "On tour this fall"),
+   with the same hairline 8px below it and 24px before the content */
 .media-head {
-  margin-bottom: 32px;
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hairline);
 }
 .media-track {
   overflow-x: auto;

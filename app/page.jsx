@@ -19,14 +19,14 @@ export default function Home() {
       <main>
         <Hero />
         <VideoFeature />
-        <Reviews />
         <Events />
+        <Reviews />
+        <Media />
         <LivesLost />
         <VideoWall />
         <Story />
         <AuthorIntro />
         <Praise />
-        <Media />
         <FinalCTA />
       </main>
       <Footer />
