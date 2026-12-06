@@ -374,16 +374,11 @@ body.menu-open .fixed-brand {
   color: #000;
 }
 .nav-burger svg {
-  width: 22px;
-  height: 22px;
+  width: 40px;
+  height: 12px;
 }
 .nav-burger:hover {
   opacity: 0.7;
-}
-@media (max-width: 560px) {
-  .nav-burger span {
-    display: none;
-  }
 }
 
 /* ---------- mobile menu ---------- */
@@ -413,15 +408,22 @@ body.menu-open .fixed-brand {
   padding: 16px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
-.mobile-menu .mclose {
+/* close button sits in a copy of the header row so the X lands exactly where
+   the menu lines are */
+.mobile-menu-bar {
   position: absolute;
-  top: 22px;
-  right: 24px;
-  background: none;
-  border: none;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.mobile-menu-bar .nav-side {
+  grid-column: 3;
+}
+.mobile-menu .mclose {
   color: #fff;
-  font-size: 34px;
-  line-height: 1;
+}
+.mobile-menu .mclose svg {
+  height: 20px;
 }
 
 /* ============================================================

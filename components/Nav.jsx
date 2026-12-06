@@ -31,22 +31,6 @@ export default function Nav({ variant = "purple" }) {
       >
         <div className="wrap nav-inner">
           <div className="nav-side left">
-            <button
-              className="nav-burger"
-              aria-label="Open menu"
-              aria-expanded={open}
-              onClick={() => setOpen(true)}
-            >
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                <path d="M3 6h18M3 12h18M3 18h18" />
-              </svg>
-              <span>Menu</span>
-            </button>
-          </div>
-
-          <a className="brand" href={light ? "/" : "#top"} aria-label="LIFELINE" />
-
-          <div className="nav-side right">
             <a
               className="btn btn-violet btn-sm"
               href={HARPER_URL}
@@ -56,13 +40,34 @@ export default function Nav({ variant = "purple" }) {
               Order
             </a>
           </div>
+
+          <a className="brand" href={light ? "/" : "#top"} aria-label="LIFELINE" />
+
+          <div className="nav-side right">
+            <button
+              className="nav-burger"
+              aria-label="Open menu"
+              aria-expanded={open}
+              onClick={() => setOpen(true)}
+            >
+              <svg width="40" height="12" viewBox="0 0 40 12" fill="none" stroke="currentColor" strokeWidth="1.6">
+                <path d="M0 3h40M0 9h40" />
+              </svg>
+            </button>
+          </div>
         </div>
       </header>
 
       <nav className={`mobile-menu${open ? " open" : ""}`} aria-hidden={!open}>
-        <button className="mclose" aria-label="Close menu" onClick={() => setOpen(false)}>
-          ×
-        </button>
+        <div className="wrap nav-inner mobile-menu-bar">
+          <div className="nav-side right">
+            <button className="nav-burger mclose" aria-label="Close menu" onClick={() => setOpen(false)}>
+              <svg width="40" height="20" viewBox="0 0 40 20" fill="none" stroke="currentColor" strokeWidth="1.6">
+                <path d="M11 1l18 18M29 1L11 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
         <a href="/" onClick={() => setOpen(false)}>Home</a>
         <a href="/about" onClick={() => setOpen(false)}>About</a>
         <a href="/events" onClick={() => setOpen(false)}>Events</a>
