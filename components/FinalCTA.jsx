@@ -1,13 +1,12 @@
 "use client";
 
 import Reveal from "./Reveal";
-import { HARPER_URL, RETAILERS, ON_SALE } from "@/lib/content";
+import { HARPER_URL, RETAILERS } from "@/lib/content";
 
 export default function FinalCTA() {
   return (
     <section className="section finalcta" id="buy">
       <Reveal className="wrap" selector=".r" stagger={0.12} y={28}>
-        <h2 className="r">{ON_SALE}</h2>
         <div className="row r">
           <a
             className="btn finalcta-btn btn-lg"

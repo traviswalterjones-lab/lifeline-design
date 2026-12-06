@@ -524,13 +524,6 @@ body.menu-open .fixed-brand {
   opacity: 1;
   border-color: #fff;
 }
-.ph-date {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.7);
-}
 @media (max-width: 560px) {
   .ph-cover {
     width: min(300px, 74vw);
@@ -788,7 +781,6 @@ body.menu-open .fixed-brand {
   display: flex;
   gap: 12px;
   justify-content: center;
-  margin-top: 38px;
   flex-wrap: wrap;
 }
 .finalcta .finalcta-btn {

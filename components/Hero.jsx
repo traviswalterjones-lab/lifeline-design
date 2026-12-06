@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { HARPER_URL, RETAILERS, ON_SALE } from "@/lib/content";
+import { HARPER_URL, RETAILERS } from "@/lib/content";
 
 gsap.registerPlugin(useGSAP);
 
@@ -123,7 +123,6 @@ export default function Hero() {
                 </a>
               ))}
             </div>
-            <div className="ph-date">{ON_SALE}</div>
           </div>
         </div>
       </div>
