@@ -43,23 +43,6 @@ export default function About() {
 
         <section className="section about-details">
           <div className="wrap about-grid">
-            <aside className="about-glance">
-              <div className="ag-title">At a glance</div>
-              <div className="ag-item">
-                <div className="ag-label">Reported from</div>
-                <div className="ag-value">
-                  Jerusalem · Cairo · South Africa · Haiti · Washington, D.C. · New
-                  York · Miami · Vermont
-                </div>
-              </div>
-              <div className="ag-item">
-                <div className="ag-label">New book</div>
-                <div className="ag-value">
-                  <em>Lifeline</em> (HarperCollins), Oct 2026
-                </div>
-              </div>
-            </aside>
-
             <div className="about-body">
               <p>
                 He also reported for <em>The Miami Herald</em> and the Associated Press, winning several awards for his work. Following his journalism career, he spent one decade

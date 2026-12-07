@@ -16,7 +16,7 @@ export default function Events() {
 
       <main>
         <section className="wrap ev-hero">
-          <div className="eyebrow">On tour · Fall 2026</div>
+          <div className="eyebrow">On tour this fall</div>
           <h1 className="ev-h1">
             Talks, conversations, and signings for <em>Lifeline</em>.
           </h1>

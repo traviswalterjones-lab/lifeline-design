@@ -7,7 +7,7 @@ export default function Story() {
     <section className="section">
       <Reveal className="wrap" selector=".r" stagger={0.12} y={28}>
         <div className="story">
-          <div className="eyebrow r">HarperCollins · Nonfiction</div>
+          <div className="eyebrow r">A HarperCollins Nonfiction Book</div>
           <h1 className="r">
             An inspiring account of how the US government built a start-up called
             PEPFAR to fight AIDS—and saved more than 26 million lives.

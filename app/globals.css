@@ -919,8 +919,7 @@ body.menu-open .fixed-brand {
   margin: 34px 0 0;
 }
 .about-intro em,
-.about-body em,
-.ag-value em {
+.about-body em {
   font-style: italic;
 }
 .about-figure {
@@ -952,36 +951,10 @@ body.menu-open .fixed-brand {
   gap: 60px;
   align-items: start;
 }
-.ag-title {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #000;
-  opacity: 0.5;
-  margin-bottom: 20px;
-}
-.ag-item {
-  padding: 18px 0;
-  border-top: 1px solid var(--hairline);
-}
-.ag-item:last-child {
-  border-bottom: 1px solid var(--hairline);
-}
-.ag-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #000;
-  opacity: 0.5;
-}
-.ag-value {
-  font-size: 16px;
-  font-weight: 340;
-  letter-spacing: -0.01em;
-  line-height: 1.5;
-  margin-top: 8px;
+/* body keeps its place in the right column (the left column used to hold
+   the "At a glance" box) */
+.about-body {
+  grid-column: 2;
 }
 .about-body p {
   font-size: 18px;
@@ -997,6 +970,9 @@ body.menu-open .fixed-brand {
   .about-grid {
     grid-template-columns: 1fr;
     gap: 36px;
+  }
+  .about-body {
+    grid-column: auto;
   }
 }
 
@@ -1423,6 +1399,16 @@ body.menu-open .fixed-brand {
   font-size: 17px;
   font-weight: var(--w-semi);
   letter-spacing: -0.01em;
+}
+.review-cite .rc-pub {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0.55;
+  margin-top: 4px;
 }
 .review-link {
   display: inline-block;

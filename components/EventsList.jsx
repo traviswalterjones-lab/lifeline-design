@@ -50,14 +50,14 @@ export default function EventsList({ events, serverNow }) {
                 {e.format}
                 {e.time ? <span className="time">{e.time}</span> : null}
               </div>
-              {e.rsvp ? (
+              {isPastEvent(e, ref) ? null : e.rsvp ? (
                 <a
                   className="btn btn-ghost btn-sm pill"
                   href={e.rsvp}
                   target="_blank"
                   rel="noopener"
                 >
-                  {isPastEvent(e, ref) ? "Details" : "RSVP"}
+                  RSVP
                 </a>
               ) : e.link ? (
                 <a
