@@ -1463,7 +1463,7 @@ body.menu-open .fixed-brand {
   display: none;
 }
 .media-rail {
-  --media-gap: 44px;
+  --media-gap: 12px;
   display: flex;
   gap: var(--media-gap);
   width: max-content;
@@ -1471,7 +1471,7 @@ body.menu-open .fixed-brand {
 /* four cards fill the content width on desktop; the fifth peeks in */
 .media-card {
   position: relative;
-  width: 247px;
+  width: 271px; /* (1120px content − 3 × 12px gaps) / 4 */
   flex: none;
   display: flex;
   flex-direction: column;
@@ -1572,7 +1572,7 @@ body.menu-open .fixed-brand {
     --media-gutter: 26px;
   }
   .media-rail {
-    --media-gap: 32px;
+    --media-gap: 10px;
   }
   .media-card {
     width: 72vw;
