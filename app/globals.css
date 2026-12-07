@@ -1470,6 +1470,7 @@ body.menu-open .fixed-brand {
     margin: 0 -26px 16px;
   }
   .review-img {
+    width: 90%;
     max-width: none;
   }
 }
