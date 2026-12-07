@@ -1428,13 +1428,36 @@ body.menu-open .fixed-brand {
   border-color: var(--ink);
 }
 @media (max-width: 860px) {
+  /* full-bleed green panel on small screens; inner padding matches the
+     page gutter so text lines up with the other sections */
+  .reviews .wrap {
+    padding: 0;
+  }
   .review-panel {
     grid-template-columns: 1fr;
-    gap: 36px;
-    padding: 44px 24px;
+    gap: 0;
+    padding: 44px 40px;
+  }
+  /* stack as: REVIEWS label → book → quote → reviewer → link */
+  .review-feature {
+    display: contents;
+  }
+  .review-panel .eyebrow {
+    order: -1;
+  }
+  .review-figure {
+    margin-bottom: 36px;
+  }
+  .review-link {
+    justify-self: start;
   }
   .review-img {
     max-width: 200px;
+  }
+}
+@media (max-width: 760px) {
+  .review-panel {
+    padding: 44px 26px;
   }
 }
 
