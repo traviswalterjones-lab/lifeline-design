@@ -1378,15 +1378,34 @@ body.menu-open .fixed-brand {
 .media {
   padding-top: 60px;
 }
+/* New Yorker-style feature: soft panel, book cover on the left, label + quote on
+   the right */
+.review-panel {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 72px;
+  align-items: center;
+  padding: 72px 64px;
+  background: #dbded5; /* soft grey-green (Kinfolk reference) */
+}
+.review-figure {
+  margin: 0;
+  text-align: center;
+}
 .reviews .eyebrow {
   margin-bottom: 18px;
-  opacity: 0.6;
+  color: var(--violet); /* brand purple, same as the Order button */
 }
-.review-feature {
-  max-width: 72%;
+/* 3D book with its own neutral shadow baked in (made for light grounds) */
+.review-img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto;
 }
 .review-quote {
-  font-size: clamp(24px, 2.9vw, 38px);
+  font-size: clamp(22px, 2.2vw, 30px);
   font-weight: var(--w-mid);
   letter-spacing: -0.025em;
   line-height: 1.2;
@@ -1418,9 +1437,14 @@ body.menu-open .fixed-brand {
 .review-link:hover {
   border-color: var(--ink);
 }
-@media (max-width: 760px) {
-  .review-feature {
-    max-width: 100%;
+@media (max-width: 860px) {
+  .review-panel {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 44px 24px;
+  }
+  .review-img {
+    max-width: 200px;
   }
 }
 
