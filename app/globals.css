@@ -874,29 +874,6 @@ body.menu-open .fixed-brand {
 .foot-col a:hover {
   color: #fff;
 }
-.foot-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 22px 0;
-  border-top: var(--rule-inverse);
-}
-.foot-bottom .copy,
-.foot-bottom .legal a {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  color: rgba(255, 255, 255, 0.5);
-  text-transform: uppercase;
-}
-.foot-bottom .legal {
-  display: flex;
-  gap: 22px;
-}
-.foot-bottom .legal a:hover {
-  color: #fff;
-}
 
 /* ============================================================
    ABOUT PAGE
@@ -1169,11 +1146,6 @@ body.menu-open .fixed-brand {
   .foot-top {
     grid-template-columns: 1fr 1fr;
     gap: 32px;
-  }
-  .foot-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
   }
 }
 
@@ -1761,9 +1733,9 @@ body.menu-open .fixed-brand {
 .ld-body {
   flex: 1;
   width: 100%;
-  max-width: 1020px;
+  max-width: 1052px;
   margin: 0 auto;
-  padding: 140px 40px 80px;
+  padding: 140px 56px 80px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1818,6 +1790,9 @@ body.menu-open .fixed-brand {
 .ld-cta:hover {
   opacity: 0.55;
 }
+.ld-short {
+  display: none;
+}
 .ld-sep {
   width: 1px;
   height: 18px;
@@ -1825,7 +1800,7 @@ body.menu-open .fixed-brand {
 }
 @media (max-width: 760px) {
   .ld-body {
-    padding: 96px 20px 60px;
+    padding: 96px 32px 44px;
   }
   .ld-title {
     font-size: 27px;
@@ -1833,8 +1808,31 @@ body.menu-open .fixed-brand {
   .ld-clip {
     margin-top: 40px;
   }
+  /* shorter on mobile: size to the content, not the full screen */
+  .ld {
+    min-height: 0;
+  }
   .ld-foot {
-    margin-top: 26px;
+    margin-top: 32px;
+    align-self: stretch;
+  }
+  /* Kinfolk mobile: "Buy the book" pinned left, "Read the Review" right */
+  .ld-ctas {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .ld-cta {
+    font-size: 15px;
+  }
+  .ld-sep {
+    display: none;
+  }
+  /* short labels on mobile: "Buy" / "Read" */
+  .ld-long {
+    display: none;
+  }
+  .ld-short {
+    display: inline;
   }
 }
 

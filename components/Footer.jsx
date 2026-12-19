@@ -54,15 +54,6 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-
-        <div className="foot-bottom">
-          <div className="copy">© 2026 John Donnelly</div>
-          <div className="legal">
-            <a href="#">Privacy</a>
-            <a href="#">Terms</a>
-            <a href="/contact">Contact</a>
-          </div>
-        </div>
       </div>
     </footer>
   );

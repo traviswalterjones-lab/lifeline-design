@@ -66,7 +66,9 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   the clipping checkerboard reaches the screen; it stays there from then on.
   Done by `components/LandingBrandTrack.jsx` setting a CSS variable — the
   shared `FixedBrand2.jsx` is not edited.
-- Responsive: stacks and scales down cleanly on mobile.
+- Responsive: stacks and scales down cleanly on mobile. On mobile the layer
+  is only as tall as its content, and the links follow Kinfolk mobile:
+  "Buy" at the left edge, "Read" at the right, no divider (short labels).
 - Gentle fade-up on load using the existing `Reveal` helper. No new libraries.
 
 ### How it's built

@@ -35,12 +35,14 @@ export default function Landing() {
 
         <div className="ld-foot ld-r">
           <div className="ld-ctas">
-            <a className="ld-cta" href={HARPER_URL} target="_blank" rel="noopener">
-              Buy the book
+            <a className="ld-cta" href={HARPER_URL} target="_blank" rel="noopener" aria-label="Buy the book">
+              <span className="ld-long">Buy the book</span>
+              <span className="ld-short">Buy</span>
             </a>
             <span className="ld-sep" aria-hidden="true" />
-            <a className="ld-cta" href={WSJ_REVIEW.url} target="_blank" rel="noopener">
-              Read the Review
+            <a className="ld-cta" href={WSJ_REVIEW.url} target="_blank" rel="noopener" aria-label="Read the Review">
+              <span className="ld-long">Read the Review</span>
+              <span className="ld-short">Read</span>
             </a>
           </div>
         </div>
