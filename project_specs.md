@@ -59,7 +59,7 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   in the site's Inter, large and light.
 - **Clipping:** the supplied WSJ screenshot (highlighted passage), centred,
   saved as `public/assets/landing/wsj-review.png`.
-- **Below (close under the clipping):** Kinfolk-style plain text links "Buy the book | Read the full review" with a thin
+- **Below (close under the clipping):** Kinfolk-style plain text links "Order the book | Read the full review" with a thin
   vertical divider (HarperCollins and the WSJ article, both new tab).
 - **LIFELINE wordmark:** the site's fixed wordmark starts in the header (top
   centre) and moves down with the scroll, arriving at its usual footer spot as
@@ -68,7 +68,7 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   shared `FixedBrand2.jsx` is not edited.
 - Responsive: stacks and scales down cleanly on mobile. On mobile the layer
   is only as tall as its content, and the links follow Kinfolk mobile:
-  "Buy" at the left edge, "Read review" at the right, no divider (short labels).
+  "Order book" at the left edge, "Read review" at the right, no divider (short labels).
 - Gentle fade-up on load using the existing `Reveal` helper. No new libraries.
 
 ### How it's built
