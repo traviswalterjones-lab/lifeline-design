@@ -4,7 +4,8 @@ import { useEffect, useRef } from "react";
 import { FEATURE_VIDEO } from "@/lib/content";
 
 // Full-screen YouTube embed on a black ground, right after the purple promo.
-// The player keeps its 16:9 shape and fills as much of the screen as fits.
+// The player keeps its 16:9 shape and is as large as fits below the header;
+// the section is exactly the player's height (no black bands).
 // youtube-nocookie keeps tracking cookies off until the visitor presses play.
 // data-hide-brand fades the floating LIFELINE wordmark while over the video.
 //
@@ -18,9 +19,9 @@ export default function VideoEmbed() {
 
   useEffect(() => {
     if (window.location.hash !== "#video") return;
-    // On upright screens the section has no header padding, so stop short by
-    // the sticky header's height (66px) to keep the player in full view.
-    const headerGap = window.matchMedia("(max-aspect-ratio: 1 / 1)").matches ? 66 : 0;
+    // Stop short by the sticky header's height (66px) so it doesn't cover
+    // the top of the player.
+    const headerGap = 66;
     const jump = () => {
       const top = ref.current?.getBoundingClientRect().top + window.scrollY - headerGap;
       if (top >= 0) window.scrollTo({ top, behavior: "instant" });

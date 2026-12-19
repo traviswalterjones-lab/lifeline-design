@@ -23,16 +23,16 @@ export default function Home() {
       <main>
         <Hero />
         <VideoEmbed />
-        <VideoFeature />
         {/* <Events /> — tour section hidden temporarily */}
         <Reviews />
         <Media />
-        <LivesLost />
+        <VideoFeature />
         <VideoWall />
         <Story />
         <AuthorIntro />
         <Praise />
         <FinalCTA />
+        <LivesLost />
       </main>
       <Footer />
     </div>

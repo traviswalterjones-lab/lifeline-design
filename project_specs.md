@@ -109,9 +109,9 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
 - New `components/VideoEmbed.jsx`, placed on `/` right after the Hero (purple
   promo) and before the Bush photo feature.
 - Embeds https://youtu.be/ENVHvCeNojw ("Interview with President George W. Bush
-  about PEPFAR") via youtube-nocookie. Full-screen black section; the player
-  keeps 16:9 and fills as much of the screen as fits below the sticky header.
-  On upright (phone) screens the section is just the edge-to-edge player. Does not autoplay.
+  about PEPFAR") via youtube-nocookie. The player keeps 16:9 and is as large
+  as fits below the sticky header; the section is exactly the player's height,
+  so there are no black bands above or below. Does not autoplay.
 - Video id/title in `FEATURE_VIDEO` in `lib/content.js`. The floating LIFELINE
   wordmark hides over the video.
 - Direct link: `/#video`, plus short link `/video` (redirect in
