@@ -55,11 +55,11 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   the visitor scrolls into the site).
 - **Masthead:** small WSJ logo image (`public/assets/landing/wsj-logo.png`),
   11px tall, left-aligned, sitting just above the headline.
-- **Headline:** "LIFELINE reviewed by the Wall Street Journal. Its conclusion:"
+- **Headline:** "WSJ review of LIFELINE. Its conclusion:"
   in the site's Inter, large and light.
 - **Clipping:** the supplied WSJ screenshot (highlighted passage), centred,
   saved as `public/assets/landing/wsj-review.png`.
-- **Below (close under the clipping):** Kinfolk-style plain text links "Buy the book | Read the Review" with a thin
+- **Below (close under the clipping):** Kinfolk-style plain text links "Buy the book | Read the full review" with a thin
   vertical divider (HarperCollins and the WSJ article, both new tab).
 - **LIFELINE wordmark:** the site's fixed wordmark starts in the header (top
   centre) and moves down with the scroll, arriving at its usual footer spot as
@@ -88,3 +88,16 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   reveals the site as before.
 - Looks right on mobile, tablet and desktop; other pages untouched.
 - Dev server runs with no console errors; `npm run build` passes.
+
+---
+
+## Feature: second review in the Reviews section
+
+- Add Jay Lefkowitz (Commentary) to `REVIEWS` in `lib/content.js`, shown first
+  (before the Ratevosian review).
+- `components/Reviews.jsx` shows one review at a time in the existing green
+  panel; dots underneath (same style as the Media section) switch between
+  them with a soft crossfade. The panel keeps the height of the longest
+  quote, so nothing jumps. One review → no dots (as before).
+- Done: both reviews readable and linked on desktop and mobile; no console
+  errors; build passes.

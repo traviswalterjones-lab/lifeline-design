@@ -19,9 +19,7 @@ export default function Landing() {
             height="103"
             alt="The Wall Street Journal"
           />
-          <h1 className="ld-title ld-r">
-            <span>{WSJ_REVIEW.headline[0]}</span> <span>{WSJ_REVIEW.headline[1]}</span>
-          </h1>
+          <h1 className="ld-title ld-r">{WSJ_REVIEW.headline}</h1>
         </div>
 
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -40,8 +38,8 @@ export default function Landing() {
               <span className="ld-short">Buy</span>
             </a>
             <span className="ld-sep" aria-hidden="true" />
-            <a className="ld-cta" href={WSJ_REVIEW.url} target="_blank" rel="noopener" aria-label="Read the Review">
-              <span className="ld-long">Read the Review</span>
+            <a className="ld-cta" href={WSJ_REVIEW.url} target="_blank" rel="noopener" aria-label="Read the full review">
+              <span className="ld-long">Read the full review</span>
               <span className="ld-short">Read</span>
             </a>
           </div>

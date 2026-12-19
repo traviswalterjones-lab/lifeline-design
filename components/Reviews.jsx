@@ -1,16 +1,17 @@
 "use client";
 
+import { useState } from "react";
 import Reveal from "./Reveal";
 import { REVIEWS } from "@/lib/content";
 
-// Featured review — the most recent published review as a pull-quote with a
-// link to the full piece, set in a soft panel beside the book cover
-// (New Yorker-style feature). More reviews can be added to REVIEWS
-// later and surfaced below the feature.
-const FEATURED = REVIEWS[0];
-
+// Reviews — one review at a time as a pull-quote with a link to the full
+// piece, set in a soft panel beside the book cover (New Yorker-style feature).
+// With more than one review, dots underneath page between them. All reviews
+// share one grid cell, so the panel keeps the height of the longest and
+// doesn't jump when the quote changes.
 export default function Reviews() {
-  if (!FEATURED) return null;
+  const [active, setActive] = useState(0);
+  if (!REVIEWS.length) return null;
 
   return (
     <section className="section reviews" id="reviews">
@@ -29,19 +30,46 @@ export default function Reviews() {
 
           <div className="review-feature">
             <div className="eyebrow r">Reviews</div>
-            <p className="review-quote r">{`“${FEATURED.quote}”`}</p>
-            <div className="review-cite r">
-              <span className="rc-name">{FEATURED.name}</span>
-              {FEATURED.pub ? <span className="rc-pub">{FEATURED.pub}</span> : null}
+
+            <div className="review-slides r">
+              {REVIEWS.map((review, i) => (
+                <div
+                  key={review.url}
+                  className={`review-slide${i === active ? " is-active" : ""}`}
+                  aria-hidden={i !== active}
+                >
+                  <p className="review-quote">{`“${review.quote}”`}</p>
+                  <div className="review-cite">
+                    <span className="rc-name">{review.name}</span>
+                    {review.pub ? <span className="rc-pub">{review.pub}</span> : null}
+                  </div>
+                  <a
+                    className="review-link"
+                    href={review.url}
+                    target="_blank"
+                    rel="noopener"
+                    tabIndex={i === active ? undefined : -1}
+                  >
+                    Read the full review <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              ))}
             </div>
-            <a
-              className="review-link r"
-              href={FEATURED.url}
-              target="_blank"
-              rel="noopener"
-            >
-              Read the full review <span aria-hidden="true">→</span>
-            </a>
+
+            {REVIEWS.length > 1 ? (
+              <div className="review-dots r">
+                {REVIEWS.map((review, i) => (
+                  <button
+                    key={review.url}
+                    type="button"
+                    className={i === active ? "active" : ""}
+                    aria-label={`Show review ${i + 1} of ${REVIEWS.length}: ${review.name}`}
+                    aria-current={i === active}
+                    onClick={() => setActive(i)}
+                  />
+                ))}
+              </div>
+            ) : null}
           </div>
         </Reveal>
       </div>

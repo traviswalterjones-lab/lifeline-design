@@ -1399,6 +1399,48 @@ body.menu-open .fixed-brand {
 .review-link:hover {
   border-color: var(--ink);
 }
+/* all reviews share one grid cell; only the active one shows (crossfade) */
+.review-slides {
+  display: grid;
+}
+.review-slide {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.45s ease, visibility 0s linear 0.45s;
+}
+.review-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.45s ease 0.1s, visibility 0s;
+}
+/* paging dots — same as the Media section, tinted for the green panel */
+.review-dots {
+  display: flex;
+  gap: 14px;
+  margin-top: 36px;
+}
+.review-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.18);
+  transition: background 0.2s ease;
+}
+.review-dots button:hover {
+  background: rgba(0, 0, 0, 0.4);
+}
+.review-dots button.active {
+  background: var(--ink);
+}
+@media (prefers-reduced-motion: reduce) {
+  .review-slide,
+  .review-slide.is-active {
+    transition: none;
+  }
+}
 @media (max-width: 860px) {
   /* full-bleed green panel on small screens; inner padding matches the
      page gutter so text lines up with the other sections */
@@ -1754,12 +1796,6 @@ body.menu-open .fixed-brand {
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.015em;
-}
-/* desktop: break after "Journal." as in the design; mobile wraps naturally */
-@media (min-width: 761px) {
-  .ld-title span {
-    display: block;
-  }
 }
 .ld-clip {
   width: 100%;
