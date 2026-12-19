@@ -1,3 +1,4 @@
+import Landing from "@/components/Landing";
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Story from "@/components/Story";
@@ -5,7 +6,8 @@ import LivesLost from "@/components/LivesLost";
 import VideoWall from "@/components/VideoWall";
 import AuthorIntro from "@/components/AuthorIntro";
 import Praise from "@/components/Praise";
-import Events from "@/components/Events";
+// Tour section hidden until more upcoming events are announced.
+// import Events from "@/components/Events";
 import VideoFeature from "@/components/VideoFeature";
 import Reviews from "@/components/Reviews";
 import Media from "@/components/Media";
@@ -15,11 +17,12 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <div className="page">
+      <Landing />
       <Nav />
       <main>
         <Hero />
         <VideoFeature />
-        <Events />
+        {/* <Events /> — tour section hidden temporarily */}
         <Reviews />
         <Media />
         <LivesLost />

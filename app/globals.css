@@ -507,7 +507,7 @@ body.menu-open .fixed-brand {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 22px;
+  gap: 20px;
 }
 .ph-retailers {
   display: flex;
@@ -1743,4 +1743,104 @@ body.menu-open .fixed-brand {
     justify-self: start;
     margin-top: 8px;
   }
+}
+
+/* ============================================================
+   LANDING — WSJ review layer shown first on the homepage.
+   In normal flow above the Hero, so the checkerboard follows
+   it up on scroll. All classes prefixed ld-.
+   ============================================================ */
+.ld {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #000;
+}
+.ld-body {
+  flex: 1;
+  width: 100%;
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 140px 40px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ld-head {
+  width: 100%;
+}
+.ld-masthead {
+  display: block;
+  width: auto;
+  height: 11px;
+  margin: 0 0 10px;
+}
+.ld-title {
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+/* desktop: break after "Journal." as in the design; mobile wraps naturally */
+@media (min-width: 761px) {
+  .ld-title span {
+    display: block;
+  }
+}
+.ld-clip {
+  width: 100%;
+  max-width: 770px;
+  height: auto;
+  margin-top: 64px;
+}
+.ld-foot {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+/* Kinfolk-style text links: "Buy | Read the Review" */
+.ld-ctas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.ld-cta {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  transition: opacity 0.2s ease;
+}
+.ld-cta:hover {
+  opacity: 0.55;
+}
+.ld-sep {
+  width: 1px;
+  height: 18px;
+  background: #000;
+}
+@media (max-width: 760px) {
+  .ld-body {
+    padding: 96px 20px 60px;
+  }
+  .ld-title {
+    font-size: 27px;
+  }
+  .ld-clip {
+    margin-top: 40px;
+  }
+  .ld-foot {
+    margin-top: 26px;
+  }
+}
+
+/* LIFELINE wordmark rides from the header down to its footer spot while the
+   landing is on screen (offset set by LandingBrandTrack). `translate` stacks
+   with the wordmark's own transform, so its centring and fades are kept. */
+html.has-landing .fixed-brand {
+  translate: 0 var(--ld-brand-y, 0px);
 }

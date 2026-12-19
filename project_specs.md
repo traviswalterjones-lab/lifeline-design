@@ -38,3 +38,51 @@ Vercel Analytics.
 - `/events` page matching the supplied design, linked from the nav menu.
 - Responsive on mobile / tablet / desktop; no other section restyled.
 - `npm run build` passes and pages render without console errors.
+
+---
+
+## Feature: WSJ review landing layer (homepage only)
+
+### What it does
+When someone opens `johndonnellyauthor.com` (`/`), the first screen is a white
+landing page featuring the Wall Street Journal review. Scrolling pushes the
+landing up; the existing newspaper-clipping checkerboard follows it up and,
+exactly as today, reveals the purple promo (book + Order now) and the rest of
+the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
+
+### Layout (matches the supplied mockup)
+- **No top bar:** no Order button or menu icon (the normal header appears once
+  the visitor scrolls into the site).
+- **Masthead:** small WSJ logo image (`public/assets/landing/wsj-logo.png`),
+  11px tall, left-aligned, sitting just above the headline.
+- **Headline:** "LIFELINE reviewed by the Wall Street Journal. Its conclusion:"
+  in the site's Inter, large and light.
+- **Clipping:** the supplied WSJ screenshot (highlighted passage), centred,
+  saved as `public/assets/landing/wsj-review.png`.
+- **Below (close under the clipping):** Kinfolk-style plain text links "Buy the book | Read the Review" with a thin
+  vertical divider (HarperCollins and the WSJ article, both new tab).
+- **LIFELINE wordmark:** the site's fixed wordmark starts in the header (top
+  centre) and moves down with the scroll, arriving at its usual footer spot as
+  the clipping checkerboard reaches the screen; it stays there from then on.
+  Done by `components/LandingBrandTrack.jsx` setting a CSS variable — the
+  shared `FixedBrand2.jsx` is not edited.
+- Responsive: stacks and scales down cleanly on mobile.
+- Gentle fade-up on load using the existing `Reveal` helper. No new libraries.
+
+### How it's built
+- New `components/Landing.jsx` (+ its styles appended to `app/globals.css`
+  under a new `LANDING` heading, all classes prefixed `ld-`).
+- `app/page.jsx`: render `<Landing />` first, before `Nav` and `Hero`.
+- It sits in the normal page flow, so the native scroll moves it up and the
+  checkerboard (Hero) comes up directly behind it — no change to `Hero.jsx`.
+- No other component, page or existing style is edited.
+
+### Data
+- WSJ article URL, logo and clipping paths stored as one `WSJ_REVIEW` entry in
+  `lib/content.js`. No database, nothing saved.
+
+### "Done" looks like
+- `/` opens on the landing; scrolling moves it up, then the checkerboard
+  reveals the site as before.
+- Looks right on mobile, tablet and desktop; other pages untouched.
+- Dev server runs with no console errors; `npm run build` passes.
