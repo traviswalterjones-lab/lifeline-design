@@ -9,7 +9,7 @@ import { FEATURE_VIDEO } from "@/lib/content";
 // youtube-nocookie keeps tracking cookies off until the visitor presses play.
 // data-hide-brand fades the floating LIFELINE wordmark while over the video.
 //
-// Direct link: /#video (and /video, which redirects there — next.config.mjs).
+// Direct link: /#videogwb (and /video, which redirects there — next.config.mjs).
 // The checkerboard curtain above is sized after load, which pushes this section
 // down, so the browser's own jump lands too early; once the layout settles we
 // jump again.
@@ -18,7 +18,8 @@ export default function VideoEmbed() {
   const src = `https://www.youtube-nocookie.com/embed/${FEATURE_VIDEO.id}?rel=0&modestbranding=1&playsinline=1`;
 
   useEffect(() => {
-    if (window.location.hash !== "#video") return;
+    // #video is the older link — still honoured so anything already shared works.
+    if (!["#videogwb", "#video"].includes(window.location.hash)) return;
     // Stop short by the sticky header's height (66px) so it doesn't cover
     // the top of the player.
     const headerGap = 66;
@@ -33,7 +34,7 @@ export default function VideoEmbed() {
   return (
     <section
       className="video-embed"
-      id="video"
+      id="videogwb"
       ref={ref}
       data-hide-brand
       aria-label={FEATURE_VIDEO.title}

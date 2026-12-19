@@ -114,7 +114,7 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   so there are no black bands above or below. Does not autoplay.
 - Video id/title in `FEATURE_VIDEO` in `lib/content.js`. The floating LIFELINE
   wordmark hides over the video.
-- Direct link: `/#video`, plus short link `/video` (redirect in
-  `next.config.mjs`). After load the page re-jumps once the checkerboard has
+- Direct link: `/#videogwb` (older `/#video` still works), plus short link
+  `/video` (redirect in `next.config.mjs`). After load the page re-jumps once the checkerboard has
   sized itself, so the link lands on the video.
 - Done: plays on desktop and mobile, no console errors, build passes.
