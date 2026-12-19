@@ -101,3 +101,20 @@ the site. Other pages (`/about`, `/events`, `/contact`) are unchanged.
   quote, so nothing jumps. One review → no dots (as before).
 - Done: both reviews readable and linked on desktop and mobile; no console
   errors; build passes.
+
+---
+
+## Feature: full-screen YouTube video after the promo
+
+- New `components/VideoEmbed.jsx`, placed on `/` right after the Hero (purple
+  promo) and before the Bush photo feature.
+- Embeds https://youtu.be/ENVHvCeNojw ("Interview with President George W. Bush
+  about PEPFAR") via youtube-nocookie. Full-screen black section; the player
+  keeps 16:9 and fills as much of the screen as fits below the sticky header.
+  On upright (phone) screens the section is just the edge-to-edge player. Does not autoplay.
+- Video id/title in `FEATURE_VIDEO` in `lib/content.js`. The floating LIFELINE
+  wordmark hides over the video.
+- Direct link: `/#video`, plus short link `/video` (redirect in
+  `next.config.mjs`). After load the page re-jumps once the checkerboard has
+  sized itself, so the link lands on the video.
+- Done: plays on desktop and mobile, no console errors, build passes.

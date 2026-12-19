@@ -1881,3 +1881,41 @@ body.menu-open .fixed-brand {
 html.has-landing .fixed-brand {
   translate: 0 var(--ld-brand-y, 0px);
 }
+
+/* ============================================================
+   VIDEO EMBED — full-screen YouTube player after the promo
+   ============================================================ */
+.video-embed {
+  --ve-head: 66px; /* sticky site header height — keep the player clear of it */
+  position: relative;
+  height: 100vh;
+  height: 100svh; /* mobile: ignore the collapsing browser bars */
+  padding-top: var(--ve-head);
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+/* largest 16:9 box that fits the screen below the header */
+.ve-frame {
+  width: min(100vw, calc((100svh - var(--ve-head)) * 16 / 9));
+  aspect-ratio: 16 / 9;
+}
+.ve-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+/* upright screens (phones): a wide video can't fill the height, so the
+   section is just the edge-to-edge player instead of big black bands */
+@media (max-aspect-ratio: 1 / 1) {
+  .video-embed {
+    height: auto;
+    padding-top: 0;
+  }
+  .ve-frame {
+    width: 100%;
+  }
+}
