@@ -40,7 +40,7 @@ export default function Landing() {
             <span className="ld-sep" aria-hidden="true" />
             <a className="ld-cta" href={WSJ_REVIEW.url} target="_blank" rel="noopener" aria-label="Read the full review">
               <span className="ld-long">Read the full review</span>
-              <span className="ld-short">Read</span>
+              <span className="ld-short">Read review</span>
             </a>
           </div>
         </div>

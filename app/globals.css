@@ -1444,6 +1444,9 @@ body.menu-open .fixed-brand {
 @media (max-width: 860px) {
   /* full-bleed green panel on small screens; inner padding matches the
      page gutter so text lines up with the other sections */
+  .reviews {
+    padding-top: 0; /* panel sits straight under the video, no white gap */
+  }
   .reviews .wrap {
     padding: 0;
   }
