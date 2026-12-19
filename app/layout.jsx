@@ -21,7 +21,7 @@ const cutiveMono = Cutive_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://lifeline-book.example"),
+  metadataBase: new URL("https://www.johndonnellyauthor.com"),
   title: "John Donnelly — Lifeline",
   description:
     "Lifeline: The Story of PEPFAR, the Greatest Humanitarian Initiative of Our Time — the new book from journalist John Donnelly. HarperCollins, October 2026.",
@@ -31,6 +31,13 @@ export const metadata = {
     description:
       "The riveting story of how the US built PEPFAR and saved more than 26 million lives. By John Donnelly. HarperCollins, October 2026.",
     type: "book",
+    // Share picture for link previews (Messages, social, Slack…) — without one,
+    // apps grab the first image on the page (the WSJ logo on the landing).
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "LIFELINE by John Donnelly" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og-image.jpg"],
   },
 };
 
